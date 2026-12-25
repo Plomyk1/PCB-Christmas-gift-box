@@ -1,0 +1,11 @@
+Part name,Qty,Price (USD),Site
+PCB,1,4.00,jlcpcb.com
+NE555P Timer,1,0.07,https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057?s=N4IgTCBcDaIHIFECsKAKIC6BfIA
+4017 IC,1,0.78,https://www.digikey.com/en/products/detail/texas-instruments/CD4017BM96/1690809?s=N4IgTCBcDaIMYBMAsAGAjAdhAXQDQgDYpQBLBKEAWjXRHwAcAXCukRgT3oFMKBDAZzggAvsKA
+2x1 pin header,1,0.10,https://www.digikey.pl/en/products/detail/harwin-inc/M20-9990246/3728226
+0.01uf Capacitor,1,0.02,https://www.digikey.com/en/products/detail/nic-components-corp/NRWC100M63V5X11F/28872666?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALGGABxwDsIAuoQA4AuUIAyuwE4BLAHYBzEAF9CAWgBMiECkj8ArgWJkQCQgFZm4ySBjyBAEy5SwABghtOkECEIBHdgE8uNkG9a4u6bCj6QA
+1uf Capacitor,1,0.02,https://www.digikey.com/en/products/detail/nic-components-corp/NRWC100M63V5X11F/28872666?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALGGABxwDsIAuoQA4AuUIAyuwE4BLAHYBzEAF9CAWgBMiECkj8ArgWJkQCQgFZm4ySBjyBAEy5SwABghtOkECEIBHdgE8uNkG9a4u6bCj6QA
+LED,10,0.60,https://www.digikey.com/en/products/detail/chromeled/CL50W4C/13151107?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALGGABxwDsIhVYcATBM9XAAw9OVuYfgF1CABwAuUEAGVJAJwCWAOwDmIAL6bCMRCCUATGQFphnEFJkCAjpICeMiw-G4Z6bCm1A
+1k resistor,1,0.10,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT1K00/1741314?s=N4IgjCBcoEwAwA4CsVQAcAuUQFUB2AlhgPIBmAsgKYCGAzgK4BOlIANCPdgNbEAWAtrTYh%2BBPNgjt%2B1AB4SQAXwXsAbKhAEAJtgC0YOJJCZswgI4YAnvPaW0LSCDoBjRQqA
+470 resistor,1,0.10,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT470R/1741440?s=N4IgjCBcoEwAwA4CsVQAcAuUQFUB2AlhgPIBmAsgKYCGAzgK4BOlIANCPdsQBYC2tbELwJ5sAFgDscQb2oAPcVJABfZewBsqEAQAm2ALRg4EdpmyCAjhgCe2EyBtoWkEHQDGK5UA
+50k potentiometer,1,1.14,https://www.digikey.com/en/products/detail/vishay-sfernice/T73XX503KT20/1587803?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALGGABxwDsIAuoQA4AuUIAyuwE4BLAHYBzEAF9CAJgAMNAKyIQKSBhwFiZEPJkACANYB5ABYBbbMzadIIAKpCB7Q6gCyudNgCufXBMIBaCGhlNCw8QhJIcngAZhBCejAYeO1kpnFJECktViJ2XCF2ASJTXHy%2BS20lVigwNhrIKXlM5OCBABMuQJkIKy4UgEd2AE8uXpAR1l8bDxQMoA
